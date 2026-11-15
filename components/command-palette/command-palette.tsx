@@ -33,7 +33,7 @@ export function CommandPalette({
           aria-label={hotkey ? `${label} (${s.isMac ? "⌘" : "Ctrl"}+${hotkey.toUpperCase()})` : label}
           aria-haspopup="dialog"
           data-slot="search-trigger"
-          className={cn("btn btn-secondary h-7 gap-1.5 px-2 text-ui-caption", triggerClassName)}
+          className={cn("btn btn-secondary min-w-20 h-6 rounded-sm gap-1.5 px-2 text-ui-caption", triggerClassName)}
         >
           <Search className="size-3.5" />
           {hotkey && (
