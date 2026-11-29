@@ -49,7 +49,7 @@ styles/tokens.css    Design tokens (colours, radii, shadows) as --ui-* CSS varia
 public/previews/     Screenshots used in the README
 ```
 
-The docs site at [kinetikui.vercel.app](https://kinetikui.vercel.app) is built from the main Kinetik
+The docs site at [kinetikui.singhgourav.site](https://kinetikui.singhgourav.site) is built from the main Kinetik
 source. When a pull request here is merged, the maintainer applies the same change there so it reaches
 the docs and the shadcn registry too.
 
