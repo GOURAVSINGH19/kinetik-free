@@ -174,4 +174,4 @@ Bug reports, fixes and ideas are all welcome.
 
 ## 📄 License
 
-[MIT](./LICENSE) for everything in this repo. Kinetik Pro components are licensed separately.
+[MIT](./LICENSE) for everything in this repo. Kinetik Pro components are not in this repo and are licensed separately under the [Kinetik Pro License](https://kinetikui.singhgourav.site/licence).
