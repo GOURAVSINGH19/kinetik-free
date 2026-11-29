@@ -1,0 +1,30 @@
+name: Component or feature idea
+description: Propose a new component or an improvement to an existing one
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: Please wait for a thumbs up on the issue before building a new component, so nobody's work goes to waste.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to see?
+      description: Describe the component or change and how it would be used.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why is it useful?
+      description: What problem does it solve, or what can't you do today?
+  - type: textarea
+    id: references
+    attributes:
+      label: Sketch, video or references
+      description: A sketch, recording or link to something similar helps a lot.
+  - type: checkboxes
+    id: contribute
+    attributes:
+      label: Contributing
+      options:
+        - label: I'd like to build this myself
