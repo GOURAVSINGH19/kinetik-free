@@ -210,3 +210,5 @@ A good bug report gets fixed much faster. Please include:
 ## License
 
 By contributing, you agree that your contributions are licensed under the [MIT License](./LICENSE).
+
+Everyone taking part is expected to follow the [Code of Conduct](./CODE_OF_CONDUCT.md).

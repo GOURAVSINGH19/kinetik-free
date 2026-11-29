@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Documentation
+    url: https://kinetikui.vercel.app
+    about: Usage guides and live previews for every component.
